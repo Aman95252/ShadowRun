@@ -1,0 +1,4 @@
+group,diners,start,break_min,walk_min,locked
+Block A,40,12:00,40,2,1
+Block B,40,12:00,40,4,0
+Block C,40,12:00,40,6,0
